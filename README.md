@@ -43,7 +43,7 @@ The notebook includes:
 - **Australia**: $3.65M in total sales (leading market)
 - **UK & India**: Strong performers
 - **Canada & New Zealand**: Expansion opportunities
-![Sales Count by Country](sales_count_by_country.png)
+![Sales Count by Country](images/sales_count_by_country.png)
 
 ### Top Sales Personnel
 - **Ches Bonnell**: Top performer with $1.02M+ in sales
@@ -55,7 +55,7 @@ The notebook includes:
 3. White Chocolate
 4. Peanut Butter Cubes
 5. Eclairs
-![Product Count by Country Breakdown](product_count_by_country.png)
+![Product Count by Country Breakdown](images/product_count_by_country.png)
 
 ### Seasonal Patterns
 - **Peak Sales**: January and June
